@@ -81,6 +81,13 @@ Add `-PwithMekanism` to a run to start it with Mekanism. On Windows, `scripts/` 
 
 Bugs and suggestions go in the [issue tracker](https://github.com/elpinho/seekerdrones/issues). For a bug, include the mod, NeoForge and Minecraft versions, the other mods you use, and the log or crash report.
 
+## How this mod is made
+
+Seeker Drones is a solo project, and I want to be open about how it's built:
+
+- **Code:** written with AI assistance (Claude), with me designing the mod, deciding how it behaves and playtesting it. Changes are checked by an automated GameTest suite that runs on every push.
+- **Sounds:** recordings by people on Freesound, credited in [`SOUND_CREDITS.md`](SOUND_CREDITS.md). Two (a beep and the siren) were synthesized for the mod.
+
 ## License
 
 - **Code:** [GNU LGPL v3.0](COPYING.LESSER) (which builds on the [GPL v3.0](COPYING)). You may use, change and share it. A changed version of the mod that you distribute must stay open source under the LGPL. Other mods may depend on and integrate with it freely.
