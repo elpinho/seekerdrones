@@ -83,12 +83,12 @@ Each milestone ends in something playable or testable. The drone and its AI come
 - **Done when:** server admins can limit drones with the safety configs, and an operator can watch a drone's FPV feed from the Drone Remote.
 
 ### M10 — Art and polish
-- Remake the textures of every block and item. The GUI art is optional (decided 2026-11-15): it may be remade later or kept as it is.
+- Final art for the drone's 3D model, texture and simple animations (rotors and a hover bob; the rotors can spin in code) and the 15 item icons. The Drone Remote's 3D held model is an optional extra.
   - The art assets are licensed under CC BY-NC-SA 4.0 (`ASSETS_LICENSE.md`, decided 2026-11-15).
-- Remake the drone's 3D model and textures, including animations (e.g. rotors, idle and chase states).
+- The seven machines and the GUI keep their current art for v1.
 - Sounds, lang, and a balance pass on the config defaults.
 - Final upgrade and Charging Station recipes (materials and costs), replacing the placeholders. They follow DESIGN.md section 7.5: `c:` tags, and base and Mekanism variants where it makes sense. The Factory, component and drone assembly recipes are already decided.
-- Machine particles are done (DESIGN.md section 7.6). The machines have a `working` block state, so the textures can include lit "on" variants.
+- Machine particles are done (DESIGN.md section 7.6). The machines have a `working` block state (lit "on" variants).
 - **Done when:** the final art is in the game, and **v1.0** is tagged.
 
 ---
